@@ -1,0 +1,93 @@
+site_name: Research & Statistics Reference
+site_description: Every research and statistics term a DPT student needs, defined with a PT example and an exam tip.
+site_url: https://docdochoggarth.github.io/Clinical_Stats/research/
+repo_url: https://github.com/DocDocHoggarth/Clinical_Stats
+edit_uri: edit/main/research_src/docs/
+copyright: Written for DPTD 712, North Central College. Examples use invented teaching data.
+
+theme:
+  name: material
+  language: en
+  font:
+    text: Source Sans 3
+    code: Roboto Mono
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - toc.follow
+    - content.action.edit
+
+extra_css:
+  - assets/extra.css
+
+extra_javascript:
+  - assets/mathjax-config.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+hooks:
+  - hooks/glossary.py
+
+# Stop the build if a link points to a page or term that doesn't exist
+validation:
+  links:
+    not_found: warn
+    anchors: warn
+    unrecognized_links: warn
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - def_list
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Modules:
+      - 1. Research foundations: 01-research-foundations.md
+      - 2. Variables and measurement: 02-variables-and-measurement.md
+      - 3. Study design and sampling: 03-study-design-and-sampling.md
+      - 4. Organizing and displaying data: 04-organizing-and-displaying-data.md
+      - 5. Diagnostic accuracy: 05-diagnostic-accuracy.md
+      - 6. Validity and reliability: 06-validity-and-reliability.md
+      - 7. Descriptive statistics: 07-descriptive-statistics.md
+      - 8. Inferential statistics: 08-inferential-statistics.md
+      - 9. Choosing a statistical test: 09-choosing-a-test.md
+      - 10. Evidence-based practice: 10-evidence-based-practice.md
+  - A to Z glossary: glossary.md
+  - How to edit this site: editing.md
