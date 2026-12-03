@@ -1,0 +1,4 @@
+# Build output from the Research & Statistics Reference (made by the publish workflow)
+_site/
+research_src/site/
+__pycache__/

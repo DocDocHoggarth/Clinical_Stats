@@ -93,6 +93,16 @@
   [data-topic="regression"]  { --topic: var(--t-reg); }
   [data-topic="diagnostic"]  { --topic: var(--t-dx); }
 
+  .ref-banner {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    margin: 28px 0 0; padding: 18px 20px;
+    background: var(--accent-soft); border: 1px solid var(--line); border-left: 6px solid var(--accent);
+    border-radius: 12px; color: inherit; text-decoration: none;
+  }
+  .ref-banner:hover, .ref-banner:focus-visible { box-shadow: var(--shadow); }
+  .ref-banner:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .ref-banner h2 { font-family: "Source Serif 4", Georgia, serif; font-size: 21px; margin: 0 0 4px; }
+  .ref-banner p { margin: 0; color: var(--muted); font-size: 16px; }
   footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 14px; color: var(--muted); }
   @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
 </style>
@@ -108,6 +118,13 @@
 </header>
 
 <main class="wrap">
+  <a class="ref-banner" href="https://docdochoggarth.github.io/Clinical_Stats/research/">
+    <div>
+      <h2>Research &amp; Statistics Reference</h2>
+      <p>Every term from these activities defined, with a PT example and an exam tip. Searchable, with an A to Z glossary.</p>
+    </div>
+    <span class="go">Open reference →</span>
+  </a>
   <nav class="filters" aria-label="Filter activities by topic">
     <button type="button" data-filter="all" aria-pressed="true">All</button>
     <button type="button" data-filter="foundations" aria-pressed="false">Foundations</button>
