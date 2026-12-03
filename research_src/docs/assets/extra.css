@@ -64,7 +64,107 @@
   font-size: 0.85em;
 }
 
-/* Module cards on the home page */
+/* ---------- Module cards on the home page ---------- */
+
 .md-typeset .grid.cards > ul > li {
+  --snake: 3px;                     /* thickness of the line that traces the box */
+  --snake-color: var(--md-primary-fg-color);
+  position: relative;
   border-top: 4px solid var(--md-primary-fg-color);
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+/* Hover (or keyboard focus): lift the card and add a drop shadow.
+   Keep the red top line, which Material would otherwise hide. */
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ul > li:focus-within {
+  border-color: var(--md-default-fg-color--lightest);
+  border-top-color: var(--md-primary-fg-color);
+  box-shadow: 0 10px 24px rgba(26, 43, 51, 0.16), 0 2px 6px rgba(26, 43, 51, 0.08);
+  transform: translateY(-3px);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:hover,
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:focus-within {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* The "snake": the red top line continues down the right side,
+   across the bottom, and up the left side.
+   ::before draws the right side, then the bottom (it grows from the top-right corner).
+   ::after draws the left side, growing upward from the bottom-left corner. */
+.md-typeset .grid.cards > ul > li::before,
+.md-typeset .grid.cards > ul > li::after {
+  content: "";
+  position: absolute;
+  box-sizing: border-box;
+  border: 0 solid transparent;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.md-typeset .grid.cards > ul > li::before {
+  top: -4px;
+  right: -1px;
+  width: var(--snake);
+  height: 0;
+  border-right-width: var(--snake);
+  border-bottom-width: var(--snake);
+  /* Going back: fold away quickly, bottom first */
+  transition: width 0.12s ease-in 0s, height 0.12s ease-in 0.12s, border-color 0s linear 0.24s;
+}
+
+.md-typeset .grid.cards > ul > li::after {
+  bottom: -1px;
+  left: -1px;
+  width: var(--snake);
+  height: 0;
+  border-left-width: var(--snake);
+  transition: height 0.12s ease-in 0s, border-color 0s linear 0.12s;
+}
+
+.md-typeset .grid.cards > ul > li:hover::before,
+.md-typeset .grid.cards > ul > li:focus-within::before {
+  height: calc(100% + 5px);
+  width: calc(100% + 2px);
+  border-color: var(--snake-color);
+  /* Down the right side, then across the bottom */
+  transition: border-color 0s, height 0.2s ease-out 0s, width 0.25s ease-out 0.2s;
+}
+
+.md-typeset .grid.cards > ul > li:hover::after,
+.md-typeset .grid.cards > ul > li:focus-within::after {
+  height: calc(100% + 5px);
+  border-color: var(--snake-color);
+  /* Then up the left side, after the bottom is drawn */
+  transition: border-color 0s linear 0.45s, height 0.2s ease-out 0.45s;
+}
+
+/* Make the whole card clickable: stretch the heading link over the card */
+.md-typeset .grid.cards > ul > li > p:first-child a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* Show keyboard focus on the whole card instead of only the heading */
+.md-typeset .grid.cards > ul > li > p:first-child a:focus-visible {
+  outline: none;
+}
+.md-typeset .grid.cards > ul > li:has(a:focus-visible) {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .grid.cards > ul > li,
+  .md-typeset .grid.cards > ul > li::before,
+  .md-typeset .grid.cards > ul > li::after {
+    transition: none !important;
+  }
+  .md-typeset .grid.cards > ul > li:hover,
+  .md-typeset .grid.cards > ul > li:focus-within {
+    transform: none;
+  }
 }
