@@ -181,6 +181,30 @@ d = \frac{\bar{x}_1 - \bar{x}_2}{SD_{\text{pooled}}}
 !!! tip "Exam tip"
     Cohen's benchmarks: 0.2 = small, 0.5 = medium, 0.8 = large. The p-value tells you whether an effect is likely real; effect size tells you how big it is.
 
+### Standardized mean difference (SMD) {#standardized-mean-difference}
+The difference between two groups' means divided by a standard deviation, which puts results measured on different scales into the same units (standard deviations).
+
+<span class="pt-example">PT example:</span> One trial measures pain on a 0–10 numeric scale and another on a 0–100 mm visual analog scale. Converting each to an SMD lets a meta-analysis combine them.
+
+!!! tip "Exam tip"
+    Cohen's *d* and Hedges' *g* (*d* with a small-sample correction) are both SMDs, read with the same 0.2 / 0.5 / 0.8 benchmarks. Forest plots in meta-analyses often show SMDs.
+
+### Within-group difference {#within-group-difference}
+The change in one group from one time point to another, such as from baseline to follow-up.
+
+<span class="pt-example">PT example:</span> The exercise group's pain dropped from 6.2 to 3.4 points over 8 weeks: a within-group improvement of 2.8 points.
+
+!!! tip "Exam tip"
+    A within-group change includes everything that happened over time: the treatment, natural recovery, placebo, and [regression to the mean](06-validity-and-reliability.md#regression-to-the-mean). It does not show that the treatment worked.
+
+### Between-group difference {#between-group-difference}
+The difference between groups in their outcome or their change, usually at follow-up; in a randomized trial it estimates the treatment effect.
+
+<span class="pt-example">PT example:</span> The exercise group improved by 2.8 points and the control group by 1.9 points, so the between-group difference is 0.9 points. That falls short of a 2-point [MCID](06-validity-and-reliability.md#mcid), even though both groups improved a lot.
+
+!!! tip "Exam tip"
+    Judge a trial by the **between-group** difference and its confidence interval. Abstracts that stress large within-group changes can make a treatment look better than it is.
+
 ### Familywise error {#familywise-error}
 The increased chance of at least one Type I error when many statistical tests are run at the same α.
 
@@ -246,6 +270,14 @@ An ANOVA comparing three or more measurements taken on the same participants, su
 
 !!! tip "Exam tip"
     It is the three-or-more-time-points version of the paired t-test. Its nonparametric alternative is the [Friedman test](09-choosing-a-test.md#friedman-test).
+
+### Mixed-design ANOVA {#mixed-design-anova}
+An ANOVA with one between-subjects factor (such as treatment group) and one within-subjects factor (such as time), used when two or more groups are each measured repeatedly; also called a split-plot ANOVA.
+
+<span class="pt-example">PT example:</span> A trial measures disability at baseline, 6 weeks and 12 weeks in a manual therapy group and an exercise group.
+
+!!! tip "Exam tip"
+    The key result is the **group × time interaction**. A significant interaction means the groups changed differently over time, which is the treatment effect. A main effect of time alone only shows that everyone changed. Many recent trials analyze this design with linear mixed models, which answer the same question.
 
 ### ANCOVA {#ancova}
 Analysis of covariance: an ANOVA that statistically adjusts group means for one or more [covariates](02-variables-and-measurement.md#covariate) related to the outcome.
