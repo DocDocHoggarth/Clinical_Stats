@@ -8,7 +8,7 @@ Use the search box to find a term, browse the [A to Z glossary](glossary.md), or
 
 -   **[1. Research foundations](01-research-foundations.md)**
 
-    Types of research, parts of a published study, and informed consent.
+    Types of research, qualitative research, parts of a published study, and research ethics.
 
 -   **[2. Variables and measurement](02-variables-and-measurement.md)**
 
@@ -16,7 +16,7 @@ Use the search box to find a term, browse the [A to Z glossary](glossary.md), or
 
 -   **[3. Study design and sampling](03-study-design-and-sampling.md)**
 
-    Control groups, blinding, randomization, observational designs, and sampling methods.
+    Control groups, blinding, randomization, other experimental and observational designs, and sampling methods.
 
 -   **[4. Organizing and displaying data](04-organizing-and-displaying-data.md)**
 
@@ -24,11 +24,11 @@ Use the search box to find a term, browse the [A to Z glossary](glossary.md), or
 
 -   **[5. Diagnostic accuracy](05-diagnostic-accuracy.md)**
 
-    The 2×2 table, sensitivity, specificity, predictive values, and likelihood ratios.
+    The 2×2 table, sensitivity, specificity, predictive values, likelihood ratios, and appraising diagnostic studies.
 
 -   **[6. Validity and reliability](06-validity-and-reliability.md)**
 
-    Types of validity, reliability statistics, correlation, MDC and MCID, and threats to validity.
+    Types of validity, reliability statistics, correlation, MDC and MCID, outcome measures, and threats to validity.
 
 -   **[7. Descriptive statistics](07-descriptive-statistics.md)**
 
@@ -44,7 +44,7 @@ Use the search box to find a term, browse the [A to Z glossary](glossary.md), or
 
 -   **[10. Evidence-based practice](10-evidence-based-practice.md)**
 
-    PICO, levels of evidence, systematic reviews, guidelines, and NNT.
+    PICO, searching, levels of evidence, systematic reviews, guidelines, NNT and NNH.
 
 </div>
 

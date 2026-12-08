@@ -23,6 +23,7 @@ flowchart TD
     N -->|3+ separate groups| AN[One-way ANOVA]
     N -->|3+ measures on the same people| RM[Repeated measures ANOVA]
     N -->|2+ independent variables| TW[Two-way ANOVA]
+    N -->|2+ groups, each measured over time| MX[Mixed-design ANOVA]
 
     NP -->|2 separate groups| MW[Mann-Whitney U]
     NP -->|2 measures on the same people| WS[Wilcoxon signed-rank]

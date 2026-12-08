@@ -1,6 +1,6 @@
 # Module 5: Diagnostic accuracy
 
-A special test is only as useful as its ability to change what you believe about your patient. This module covers the 2×2 table and every statistic built from it, from sensitivity and specificity to likelihood ratios and post-test probability.
+A special test is only as useful as its ability to change what you believe about your patient. This module covers the 2×2 table and every statistic built from it, from sensitivity and specificity to likelihood ratios and post-test probability, and how to judge whether a diagnostic study's numbers can be trusted.
 
 !!! info "Related activities"
     Practice the calculations in the [Clinical Statistics Review](https://docdochoggarth.github.io/Clinical_Stats/clinical-statistics-review.html), then test yourself in the [Diagnose Before Discharge escape room](https://docdochoggarth.github.io/Clinical_Stats/Clinical_Stats_Escape_Room.html).
@@ -230,3 +230,29 @@ A set of tests or findings interpreted together, often requiring a minimum numbe
 
 !!! tip "Exam tip"
     Requiring more tests to be positive increases specificity (and LR+) but lowers sensitivity.
+
+## Appraising a diagnostic accuracy study
+
+### Spectrum bias {#spectrum-bias}
+Distorted accuracy estimates that occur when a study's patients don't reflect the range of severity and similar-looking conditions seen in real practice.
+
+<span class="pt-example">PT example:</span> A study compares patients with obvious, complete ACL ruptures against healthy athletes with no knee complaints. The test looks far more accurate than it would in a clinic, where it must separate partial tears from other painful knees.
+
+!!! tip "Exam tip"
+    Ask: were the study's patients like the ones I'd use this test on? Studies that compare severe cases with healthy controls inflate both sensitivity and specificity.
+
+### Verification bias {#verification-bias}
+Bias that occurs when not every patient in a study receives the reference standard, usually because only those with a positive test are sent for it; also called work-up bias.
+
+<span class="pt-example">PT example:</span> Only patients with a positive special test are referred for MRI, so tears in patients who tested negative are never found.
+
+!!! tip "Exam tip"
+    When mostly test-positive patients get verified, sensitivity is usually overestimated and specificity underestimated. In a good study, **every** patient gets the same reference standard.
+
+### QUADAS-2 {#quadas-2}
+A tool for appraising diagnostic accuracy studies that rates risk of bias in four areas: patient selection, the index test, the reference standard, and flow and timing.
+
+<span class="pt-example">PT example:</span> A systematic review of shoulder impingement tests uses QUADAS-2 and finds that most studies had high risk of bias in patient selection.
+
+!!! tip "Exam tip"
+    QUADAS-2 is to diagnostic studies what the [PEDro scale](10-evidence-based-practice.md#pedro-scale) is to intervention trials. It also asks whether each study applies to your question.

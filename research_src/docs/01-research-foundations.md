@@ -1,6 +1,6 @@
 # Module 1: Research foundations
 
-Research is how a profession tests its assumptions. This module covers the kinds of research PTs read, the parts of a published study, and the ethical protections every study owes its participants.
+Research is how a profession tests its assumptions. This module covers the kinds of research PTs read (including qualitative research), the parts of a published study, and the ethical principles and protections every study owes its participants.
 
 ## Kinds of research
 
@@ -59,6 +59,48 @@ Knowledge gained by observation or measurement rather than by opinion, theory, o
 
 !!! tip "Exam tip"
     Empirical methods are what make a study checkable: another researcher could repeat the measurements.
+
+## Qualitative research
+
+### Qualitative research {#qualitative-research}
+Research that explores experiences, beliefs, and meanings through words rather than numbers, usually from interviews, focus groups, or observation.
+
+<span class="pt-example">PT example:</span> Interviews with 15 adults after stroke explore why some stop their home exercise program once formal therapy ends.
+
+!!! tip "Exam tip"
+    Qualitative research answers "what is it like?" and "why?" Quantitative research answers "how much?" and "does it work?" Qualitative findings are judged by [trustworthiness](#trustworthiness), not by p-values.
+
+### Phenomenology {#phenomenology}
+A qualitative approach that describes the lived experience of a phenomenon from the point of view of the people who have it.
+
+<span class="pt-example">PT example:</span> A study describes what living with chronic low back pain is like for long-haul truck drivers.
+
+!!! tip "Exam tip"
+    Phenomenology = **lived experience**.
+
+### Grounded theory {#grounded-theory}
+A qualitative approach that builds a new theory directly from the data, comparing each new interview with earlier ones until no new ideas emerge (saturation).
+
+<span class="pt-example">PT example:</span> Interviews with patients and therapists produce a model of how patients decide whether to return to sport after ACL reconstruction.
+
+!!! tip "Exam tip"
+    Grounded theory = **generates a theory**. Look for "constant comparison" and "saturation" in the methods.
+
+### Ethnography {#ethnography}
+A qualitative approach that studies the culture, shared practices, and beliefs of a group, usually by the researcher spending extended time with the group and observing it.
+
+<span class="pt-example">PT example:</span> A researcher spends six months on an inpatient rehab unit observing how staff and patients talk about independence.
+
+!!! tip "Exam tip"
+    Ethnography = **culture of a group**, studied by immersion and participant observation.
+
+### Trustworthiness {#trustworthiness}
+The qualitative counterpart of validity and reliability, usually judged on four criteria: credibility, transferability, dependability, and confirmability.
+
+<span class="pt-example">PT example:</span> Researchers strengthen credibility by asking participants to check whether the themes match their experience (member checking), and confirmability by keeping an audit trail of every coding decision.
+
+!!! tip "Exam tip"
+    Approximate matches with quantitative ideas: credibility ≈ internal validity, transferability ≈ external validity, dependability ≈ reliability, confirmability ≈ objectivity.
 
 ## Parts of a published study
 
@@ -145,3 +187,35 @@ Valid consent explains:
 
 !!! tip "Exam tip"
     Participants must be able to withdraw at any time without losing their usual care. Any answer that limits that right is wrong.
+
+### Belmont Report {#belmont-report}
+The 1979 United States report that set out the three ethical principles behind research with human participants: respect for persons, beneficence, and justice.
+
+<span class="pt-example">PT example:</span> An IRB reviewing a DPT research project checks the consent form (respect for persons), the safety plan (beneficence), and the recruitment plan (justice).
+
+!!! tip "Exam tip"
+    Match each principle to its practice: respect for persons → informed consent; beneficence → risk-benefit assessment; justice → fair selection of participants.
+
+### Respect for persons {#respect-for-persons}
+The ethical principle that people should be treated as autonomous decision-makers, and that people with reduced autonomy deserve extra protection.
+
+<span class="pt-example">PT example:</span> A study of adults with moderate dementia gets consent from a legal representative and also asks each participant for their assent.
+
+!!! tip "Exam tip"
+    Children, people with cognitive impairment, and prisoners are vulnerable populations needing extra protection.
+
+### Beneficence {#beneficence}
+The ethical principle that researchers must avoid harm and maximize possible benefits, so a study's risks are justified by what it could achieve.
+
+<span class="pt-example">PT example:</span> A high-intensity training trial after cardiac surgery includes heart-rate limits, stopping rules, and a safety monitor.
+
+!!! tip "Exam tip"
+    Beneficence is the principle behind weighing risks against benefits.
+
+### Justice {#justice}
+The ethical principle that the burdens and benefits of research should be shared fairly, so no group is chosen for convenience or left out without good reason.
+
+<span class="pt-example">PT example:</span> A clinic doesn't recruit only Medicaid patients for a risky trial while offering a promising new therapy only to privately insured patients.
+
+!!! tip "Exam tip"
+    Justice concerns **who** is selected to take part.

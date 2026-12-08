@@ -151,7 +151,7 @@ A line graph of one variable measured at regular time intervals, used to show tr
 <span class="pt-example">PT example:</span> Monthly fall rates on a rehab unit for 3 years, with a marker where a new fall-prevention program started.
 
 !!! tip "Exam tip"
-    Single-subject (A-B-A) designs in PT are read as time series graphs: compare the trend during baseline with the trend during intervention.
+    [Single-subject (A-B-A) designs](03-study-design-and-sampling.md#single-subject-design) in PT are read as time series graphs: compare the trend during baseline with the trend during intervention.
 
 ### Scatterplot {#scatterplot}
 A graph that plots each participant as a point using two continuous variables, one on each axis, to show whether and how they are related.

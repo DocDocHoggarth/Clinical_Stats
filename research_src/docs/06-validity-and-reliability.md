@@ -1,6 +1,6 @@
 # Module 6: Validity, reliability, and threats
 
-A measurement is useful only if it is consistent (reliable) and measures what it claims to (valid). This module covers both, how agreement and correlation are measured, how much change is real, and what can undermine a study's conclusions.
+A measurement is useful only if it is consistent (reliable) and measures what it claims to (valid). This module covers both, how agreement and correlation are measured, how much change is real, the main types of outcome measures, and what can undermine a study's conclusions.
 
 !!! note "Two meanings of validity"
     *Measurement validity* asks whether a test measures what it claims to. *Study validity* ([internal](#internal-validity) and [external](#external-validity)) asks whether a study's conclusions are trustworthy and whether they generalize. Both appear on this page.
@@ -155,6 +155,22 @@ The consistency of the measuring tool itself, separate from the person using it.
 !!! tip "Exam tip"
     Calibrate instruments before blaming raters for inconsistent readings.
 
+### Internal consistency {#internal-consistency}
+The degree to which the items of a multi-item scale measure the same underlying construct, so people who score high on one item tend to score high on the others.
+
+<span class="pt-example">PT example:</span> On a 10-item neck disability questionnaire, patients who report difficulty reading also tend to report difficulty driving and concentrating.
+
+!!! tip "Exam tip"
+    Internal consistency is reliability **within one administration** of a questionnaire. Test-retest reliability is across administrations. It is usually reported as [Cronbach's alpha](#cronbachs-alpha).
+
+### Cronbach's alpha {#cronbachs-alpha}
+A statistic from 0 to 1 that measures internal consistency, based on how strongly the items of a scale correlate with each other.
+
+<span class="pt-example">PT example:</span> A new fear-of-falling questionnaire has α = 0.86, so its items hang together well.
+
+!!! tip "Exam tip"
+    Values of about 0.70 to 0.90 are generally acceptable. Above about 0.90 can mean some items are redundant, asking the same thing twice.
+
 ### Percent agreement {#percent-agreement}
 The number of times raters agree divided by the total number of ratings.
 
@@ -267,7 +283,33 @@ A measure's ability to detect change when a real change has occurred.
 <span class="pt-example">PT example:</span> A general health questionnaire barely moves after ankle surgery recovery, while a foot-specific scale shows a large improvement: the foot scale is more responsive.
 
 !!! tip "Exam tip"
-    A measure with a **ceiling effect** (many patients already scoring the maximum) cannot show improvement and has poor responsiveness.
+    A measure with a [ceiling effect](#floor-and-ceiling-effects) (many patients already scoring the maximum) cannot show improvement and has poor responsiveness.
+
+### Floor and ceiling effects {#floor-and-ceiling-effects}
+A floor effect occurs when many people score at a measure's lowest possible value, and a ceiling effect when many score at its highest, so changes beyond that limit can't be detected.
+
+<span class="pt-example">PT example:</span> Many active older adults score the maximum 56 on the Berg Balance Scale (a ceiling effect), even though some of them still fall. A harder test, such as the Mini-BESTest, can separate them.
+
+!!! tip "Exam tip"
+    A common rule of thumb: more than 15% of people at the top or bottom score signals a meaningful floor or ceiling effect. Pick a measure that fits your patient's level of ability.
+
+## Types of outcome measures
+
+### Patient-reported outcome measure (PROM) {#prom}
+A questionnaire or rating that the patient completes about their own symptoms, function, or quality of life, with no interpretation by a clinician.
+
+<span class="pt-example">PT example:</span> The Oswestry Disability Index, the Lower Extremity Functional Scale (LEFS), and the Neck Disability Index.
+
+!!! tip "Exam tip"
+    PROMs capture what matters to the patient, which makes them [patient-important outcomes](10-evidence-based-practice.md#patient-important-outcome). They are usually ordinal, even when their scores are added up.
+
+### Performance-based measure {#performance-based-measure}
+An outcome measure in which the patient performs a standardized task and the clinician times, counts, or scores the performance.
+
+<span class="pt-example">PT example:</span> The Timed Up and Go, the 6-minute walk test, the 30-second chair stand, and gait speed.
+
+!!! tip "Exam tip"
+    Performance-based measures show what a patient **can** do in the clinic. PROMs show what they **report** doing in daily life. The two often disagree, so many guidelines recommend using both.
 
 ## Threats to validity
 

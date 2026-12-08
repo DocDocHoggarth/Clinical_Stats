@@ -1,6 +1,6 @@
 # Module 3: Study design and sampling
 
-A study's design decides what its results can prove. This module covers how studies are set up to isolate an intervention's effect, the main observational designs, and how participants are chosen.
+A study's design decides what its results can prove. This module covers how studies are set up to isolate an intervention's effect, the other experimental, descriptive, and observational designs PTs read, and how participants are chosen.
 
 !!! info "Related activity"
     Build a trial step by step in [Design Your Own RCT](https://docdochoggarth.github.io/Clinical_Stats/Design_Your_Own_RCT_Lab.html).
@@ -135,7 +135,91 @@ Systematic error that pushes results consistently in one direction, away from th
 !!! tip "Exam tip"
     Bias is not fixed by a bigger sample. Random error shrinks as samples grow; systematic error does not.
 
+## Other experimental designs
+
+### Quasi-experimental design {#quasi-experimental-design}
+A study in which the researcher applies an intervention but does not randomly assign participants to groups.
+
+<span class="pt-example">PT example:</span> One hospital floor adopts an early-mobility protocol while another floor continues usual care, and the two floors' lengths of stay are compared.
+
+!!! tip "Exam tip"
+    Quasi-experimental = intervention **without** randomization, so the groups may differ at baseline. Look for whether the authors adjusted for those differences.
+
+### Pre-post design {#pre-post-design}
+A design in which one group is measured before and after an intervention, with no control group; also called a one-group pretest-posttest design.
+
+<span class="pt-example">PT example:</span> 25 patients with knee osteoarthritis complete 8 weeks of aquatic exercise, and their WOMAC scores improve by 12 points.
+
+!!! tip "Exam tip"
+    It can't separate the treatment effect from natural recovery, [regression to the mean](06-validity-and-reliability.md#regression-to-the-mean), or placebo, which is why the change it reports is a [within-group difference](08-inferential-statistics.md#within-group-difference) only.
+
+### Crossover design {#crossover-design}
+A design in which every participant receives each intervention in turn, in a randomly assigned order, usually with a washout period between them.
+
+<span class="pt-example">PT example:</span> Patients with chronic ankle instability wear a brace for 2 weeks and no brace for 2 weeks, in random order, and their balance is tested at the end of each period.
+
+!!! tip "Exam tip"
+    Each person acts as their own control, so fewer participants are needed. It suits stable, chronic conditions, not ones that heal or whose treatment has a lasting carryover effect.
+
+### Explanatory trial {#explanatory-trial}
+A trial designed to test whether an intervention works under ideal, tightly controlled conditions, with strict eligibility criteria and expert delivery.
+
+<span class="pt-example">PT example:</span> A university lab tests a standardized motor-control program delivered by two specialist therapists to carefully selected patients with low back pain.
+
+!!! tip "Exam tip"
+    Explanatory trials measure [efficacy](10-evidence-based-practice.md#efficacy).
+
+### Pragmatic trial {#pragmatic-trial}
+A trial designed to test whether an intervention works in routine practice, with broad eligibility criteria, usual clinicians, and flexible delivery.
+
+<span class="pt-example">PT example:</span> 40 community clinics deliver a low back pain program to any adult who attends, using their own therapists.
+
+!!! tip "Exam tip"
+    Pragmatic trials measure [effectiveness](10-evidence-based-practice.md#effectiveness) and generalize better to your own clinic. Most trials fall somewhere between pragmatic and explanatory.
+
+### Single-subject design {#single-subject-design}
+A design in which one participant (or a few) is measured repeatedly during a baseline phase (A) and an intervention phase (B), so each person serves as their own control.
+
+<span class="pt-example">PT example:</span> A child with cerebral palsy has gait speed measured 5 times during a no-treatment baseline (A), 10 times during treadmill training (B), and 5 times after training stops (A).
+
+!!! tip "Exam tip"
+    The data are shown as a [time series graph](04-organizing-and-displaying-data.md#time-series-graph) and analyzed by comparing level, trend, and variability between phases. Withdrawing the intervention (A-B-A) strengthens the case that it caused the change.
+
+## Descriptive designs
+
+### Case report {#case-report}
+A detailed description of the examination, intervention, and outcomes for a single patient, often one with an unusual presentation or a novel approach.
+
+<span class="pt-example">PT example:</span> A report describes the rehabilitation of a professional dancer after a rare hip labral repair.
+
+!!! tip "Exam tip"
+    Case reports generate hypotheses and teach clinical reasoning, but they can't show that an intervention caused the outcome. They sit at the bottom of the [levels of evidence](10-evidence-based-practice.md#levels-of-evidence).
+
+### Case series {#case-series}
+A description of a group of patients with the same condition or intervention, followed over time, with no comparison group.
+
+<span class="pt-example">PT example:</span> Outcomes are reported for 18 consecutive patients who received blood flow restriction training after Achilles tendon repair.
+
+!!! tip "Exam tip"
+    A case series is a step up from a single case report but has the same weakness: no control group.
+
 ## Observational designs
+
+### Prospective study {#prospective-study}
+A study that plans its measurements in advance and collects data forward in time from the start of the study.
+
+<span class="pt-example">PT example:</span> Older adults complete a balance assessment now and are followed for 12 months to record falls.
+
+!!! tip "Exam tip"
+    Prospective data are collected with standard methods for the study's purpose, so they are usually more complete and less biased than retrospective data.
+
+### Retrospective study {#retrospective-study}
+A study that uses data already collected for another purpose, such as medical records or a registry, to look back in time.
+
+<span class="pt-example">PT example:</span> A chart review of 400 patients discharged last year compares length of stay for those who did and did not start PT within 24 hours of surgery.
+
+!!! tip "Exam tip"
+    Retrospective studies are fast and cheap, but researchers are limited to whatever was recorded, and missing or inconsistent data are common. A cohort study can be prospective or retrospective.
 
 ### Cohort study {#cohort-study}
 An observational study that follows a group defined by an exposure forward in time to see who develops an outcome.
